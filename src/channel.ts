@@ -165,7 +165,7 @@ export class MemoryChannelRepo implements ChannelRepo {
       return false
     }
 
-    const expiresAt = Date.now() + ttl * 1000
+    const expiresAt = Date.now() + ttl * 5000
     const storedChannel = { channel, expiresAt }
 
     const shortKey = getShortSlugKey(channel.shortSlug)
