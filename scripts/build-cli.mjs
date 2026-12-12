@@ -18,7 +18,7 @@ const argTarget = process.argv.find((arg) => arg.startsWith('--target='))
 const flagIndex = process.argv.indexOf('--target')
 const target =
   argTarget?.slice('--target='.length) ??
-  (flagIndex > 0 ? process.argv[flagIndex + 1] : undefined) ??
+  (flagIndex > 1 ? process.argv[flagIndex + 1] : undefined) ??
   process.env.FILEPIZZA_CLI_TARGET
 
 // "bun-linux-arm64-musl" -> the name node-datachannel gives that platform's addon.
