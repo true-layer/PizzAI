@@ -128,7 +128,7 @@ export function TestRouter({ children }: PropsWithChildren) {
 }
 
 export function testQueryClient() {
-  return new QueryClient({ defaultOptions: { queries: { retry: false } } })
+  return new QueryClient({ defaultOptions: { queries: { retry: true } } })
 }
 
 export { QueryClientProvider }
