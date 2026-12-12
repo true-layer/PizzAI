@@ -17,7 +17,7 @@
 
 ## Overview
 
-**PizzAI** is an autonomous AI payment agent designed to make real-world purchases directly from a customer's linked bank account.
+**PizzAI** is an autonomous Anthropic-based AI payment agent designed to make real-world purchases directly from a customer's linked bank account.
 
 Powered by AI agent technology and open banking payment infrastructure, PizzAI can discover products, build orders, calculate totals, and execute payments within customer-defined financial permissions.
 
@@ -277,11 +277,6 @@ PizzAI distinguishes between AI decision-making and regulated payment execution.
 
 The architecture does not assume that an AI agent can bypass banking authorization, payment-provider requirements, or applicable financial regulations.
 
-## Disclaimer
-
-PizzAI is an independent project and is not affiliated with, endorsed by, or operated by Anthropic, Claude, TrueLayer, Lloyds Banking Group, Papa Johns, or the Financial Conduct Authority.
-
-The Papa Johns payment trial is an example of emerging agentic payment technology, not a PizzAI deployment. The architecture and capabilities described in this repository should not be interpreted as evidence of a live commercial integration unless separately demonstrated.
 
 ---
 
